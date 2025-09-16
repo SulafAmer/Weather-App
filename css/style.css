@@ -1,0 +1,132 @@
+body{
+    background-color: #1E202B;
+}
+h1{
+    font-size: 90px;
+}
+.active{
+    border: 2px solid #009AD8 !important;
+    color: #009AD8 !important;
+}
+.nav-link:hover{
+    border: 2px solid #009AD8;
+    color: #009AD8 !important;
+}
+.nav-link{
+    transition: all 0.5s;
+     border-radius: 20px;
+     border: 2px solid #1E202B;
+}
+.search-div{
+    background-image: url(../images/banner.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    padding: 5% 0 14% 0;
+    
+}
+.search-container{
+    margin: 0 0;
+    background-color: #1E202B;
+}
+.search-input::placeholder{
+    color: gray;
+}
+.nav-link {
+    margin:8px 0; 
+  }
+
+.search-btn{
+    background-color: #009AD8;
+}
+
+.weather-table{
+    transform: translateY(-10%);
+}
+
+@media (min-width: 576px) {
+.weather-table{
+    transform: translateY(-5%);
+}
+} 
+
+
+@media (min-width: 768px) {
+    .weather-table{
+    transform: translateY(-5%);
+}
+  }
+
+
+@media (min-width: 992px) { 
+    .weather-table{
+    transform: translateY(-15%);
+}
+.nav-link{
+    margin: 0; 
+  }
+ }
+
+
+@media (min-width: 1200px) { 
+    .weather-table{
+    transform: translateY(-25%);
+}
+}
+
+@media (min-width: 1400px) { 
+    .weather-table{
+    transform: translateY(-25%);
+}
+ }
+
+
+.gray-cards{
+    background-color: #323544;
+    color: rgb(194, 194, 194);
+}
+.center-card {
+    background-color: #262936;
+    color: rgb(194, 194, 194);
+}
+.card-header{
+    background-color: rgba(0, 0, 0, 0.146);
+}
+.row{
+    border-radius: 15px !important;
+}
+footer{
+    background-color: #262936;
+}
+.footer-icons{
+    color: #009AD8;
+    width: 20px;
+    height: 15px;
+    text-align: center;
+}
+.icons-div{
+    background-color: rgba(0, 0, 0, 0.285);
+    border-radius: 50%;
+}
+.icons-div:hover{
+    background-color: #009AD8;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.icons-div i{
+    transition: all 0.2s;
+}
+.icons-div:hover i{
+    color: white;
+}
+footer p{
+        color: rgb(194, 194, 194);
+
+}
+input:focus{
+    outline: none !important;
+    box-shadow: none !important;
+}
+.dayStatus{
+    color: #009AD8;
+}
